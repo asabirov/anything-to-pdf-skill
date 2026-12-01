@@ -2,7 +2,7 @@
 name: everything-to-pdf
 description: Use when converting Markdown, plain text or code, an image, local static HTML, or a web page into a PDF. Local inputs get a themed, paginated WeasyPrint render; a web page is printed by headless Chrome and loses the theme. Excludes office documents and editing existing PDFs.
 metadata:
-  version: "0.3.0"
+  version: "0.4.0"
 ---
 
 Convert the user's input without rewriting or summarizing its content. Run the
